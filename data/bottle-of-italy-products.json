@@ -2,7 +2,7 @@
   "version": 1,
   "merchant": "Bottle of Italy",
   "network": "Webgains",
-  "checkedAt": "2026-11-30T16:50:47.400Z",
+  "checkedAt": "2026-12-01T23:46:33.501Z",
   "count": 150,
   "records": [
     {
@@ -30,6 +30,7 @@
         "happy-hour",
         "mondo",
         "novita",
+        "offerte-natale",
         "pesce",
         "pinot-meunier",
         "pinot-nero",
@@ -66,7 +67,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_49273787482450",
@@ -90,6 +91,7 @@
         "francia",
         "happy-hour",
         "mondo",
+        "offerte-natale",
         "pesce",
         "pinot-meunier",
         "pinot-nero",
@@ -124,7 +126,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50742403072338",
@@ -179,7 +181,7 @@
         "Pays": "France\nZone de production Premier Cru",
         "Taper": "Vin mousseux sec"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_42148320575705",
@@ -205,6 +207,7 @@
         "happy-hour",
         "mondo",
         "novita",
+        "offerte-natale",
         "over-9",
         "par-",
         "pesce",
@@ -241,7 +244,7 @@
         "Pays": "France\nZone de production Région Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895549903186",
@@ -264,6 +267,7 @@
         "francia",
         "happy-hour",
         "mondo",
+        "offerte-natale",
         "pinot-meunier",
         "pinot-nero",
         "prezzo-cartone",
@@ -298,7 +302,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50742404284754",
@@ -353,7 +357,7 @@
         "Pays": "France\nZone de production Premier Cru, Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50502043140434",
@@ -376,6 +380,7 @@
         "giv",
         "happy-hour",
         "mondo",
+        "offerte-natale",
         "pesce",
         "pinot-meunier",
         "pinot-nero",
@@ -410,7 +415,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_52901515886930",
@@ -463,7 +468,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47245068697938",
@@ -489,6 +494,7 @@
         "francia",
         "happy-hour",
         "mondo",
+        "offerte-natale",
         "pinot-meunier",
         "pinot-nero",
         "speciale-bollicine",
@@ -522,7 +528,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50742402810194",
@@ -575,7 +581,7 @@
         "Pays": "Italie\nZone de production Collio",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50742406185298",
@@ -628,7 +634,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895568122194",
@@ -682,7 +688,7 @@
         "Pays": "France\nZone de production 1er Cru, Champagne",
         "Taper": "Vin mousseux extra brut"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47245069287762",
@@ -706,6 +712,7 @@
         "francia",
         "happy-hour",
         "mondo",
+        "offerte-natale",
         "pinot-meunier",
         "pinot-nero",
         "speciale-bollicine",
@@ -739,7 +746,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50742403268946",
@@ -792,7 +799,7 @@
         "Pays": "France\nZone de production Région Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_43760601956569",
@@ -820,6 +827,7 @@
         "happy-hour",
         "metodo-classico",
         "mondo",
+        "offerte-natale",
         "pesce",
         "sciabolare",
         "tavola-ferragosto",
@@ -852,7 +860,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux sec"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50742403793234",
@@ -907,7 +915,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50459393425746",
@@ -963,7 +971,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895597515090",
@@ -1017,7 +1025,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47245072630098",
@@ -1041,6 +1049,7 @@
         "francia",
         "happy-hour",
         "mondo",
+        "offerte-natale",
         "speciale-bollicine",
         "tavola-ferragosto",
         "vini",
@@ -1072,7 +1081,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47245071647058",
@@ -1097,6 +1106,7 @@
         "francia",
         "happy-hour",
         "mondo",
+        "offerte-natale",
         "pinot-meunier",
         "pinot-nero",
         "speciale-bollicine",
@@ -1130,7 +1140,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_53712156590418",
@@ -1190,7 +1200,7 @@
         "Pays": "France\nZone de production Premier Cru, Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50794939580754",
@@ -1245,7 +1255,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_48453987369298",
@@ -1266,6 +1276,7 @@
         "francia",
         "giv",
         "happy-hour",
+        "offerte-natale",
         "pesce",
         "sped-2-5",
         "tavola-ferragosto",
@@ -1298,7 +1309,7 @@
         "Pays": "France\nZone de production Beaumont des Crayeres",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895554261330",
@@ -1355,7 +1366,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895603151186",
@@ -1407,7 +1418,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50341299487058",
@@ -1429,6 +1440,7 @@
         "diretta",
         "francia",
         "novita",
+        "offerte-natale",
         "pesce",
         "pinot-meunier",
         "pinot-nero",
@@ -1465,7 +1477,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle rosé"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895552426322",
@@ -1487,6 +1499,7 @@
         "francia",
         "happy-hour",
         "mondo",
+        "offerte-natale",
         "pinot-nero",
         "prezzo-cartone",
         "sped-2-5",
@@ -1521,7 +1534,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895593419090",
@@ -1575,7 +1588,7 @@
         "Pays": "France\nZone de production Grand Cru",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47245069091154",
@@ -1599,6 +1612,7 @@
         "francia",
         "happy-hour",
         "mondo",
+        "offerte-natale",
         "speciale-bollicine",
         "tavola-ferragosto",
         "vini",
@@ -1629,7 +1643,7 @@
         "Pays": "France\nZone de production Région Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47245072531794",
@@ -1685,7 +1699,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_53712154100050",
@@ -1743,7 +1757,7 @@
         "Pays": "France\nZone de production Premier Cru, Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_43760854302937",
@@ -1769,6 +1783,7 @@
         "happy-hour",
         "metodo-classico",
         "mondo",
+        "offerte-natale",
         "over-50",
         "pesce",
         "pinot-meunier",
@@ -1804,7 +1819,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_42029373063385",
@@ -1831,6 +1846,7 @@
         "francia",
         "grand-cru",
         "mondo",
+        "offerte-natale",
         "over-50",
         "over-9",
         "pinot-nero",
@@ -1869,7 +1885,7 @@
         "Pays": "France\nZone de production Montagne de Reims",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895587815762",
@@ -1926,7 +1942,7 @@
         "Pays": "France\nZone de production Grand Cru",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47245071843666",
@@ -1951,6 +1967,7 @@
         "francia",
         "happy-hour",
         "mondo",
+        "offerte-natale",
         "over-50",
         "speciale-bollicine",
         "tavola-ferragosto",
@@ -1983,7 +2000,7 @@
         "Pays": "France\nZone de production Côte des Blancs",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895579525458",
@@ -2037,7 +2054,7 @@
         "Pays": "France\nZone de production 1er Cru, Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895586210130",
@@ -2058,6 +2075,7 @@
         "francia",
         "happy-hour",
         "mondo",
+        "offerte-natale",
         "over-50",
         "pinot-nero",
         "pinot-noir",
@@ -2093,7 +2111,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux rosé demi-sec"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_43760860201177",
@@ -2121,6 +2139,7 @@
         "MANILA",
         "metodo-classico",
         "mondo",
+        "offerte-natale",
         "pesce",
         "pinot-meunier",
         "pinot-nero",
@@ -2156,7 +2175,7 @@
         "Pays": "France\nZone de production Reims, Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50742399205714",
@@ -2210,7 +2229,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895594041682",
@@ -2264,7 +2283,7 @@
         "Pays": "France\nZone de production Côte des Blancs",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895596826962",
@@ -2317,7 +2336,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895590011218",
@@ -2371,7 +2390,7 @@
         "Pays": "France\nZone de production Grand Cru",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895579165010",
@@ -2427,7 +2446,7 @@
         "Pays": "France\nZone de production Mouzon, Champagne",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895561797970",
@@ -2468,7 +2487,7 @@
         "Format": "ions techniques",
         "Producteur": "Laherte Frères\nVintage 2021"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_42150252085465",
@@ -2494,6 +2513,7 @@
         "francia",
         "mondo",
         "novita",
+        "offerte-natale",
         "over-50",
         "over-9",
         "par-",
@@ -2528,7 +2548,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895567106386",
@@ -2582,7 +2602,7 @@
         "Pays": "France\nZone de production Les Charmiers, Premier Cru",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50794913464658",
@@ -2639,7 +2659,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_53093687427410",
@@ -2694,7 +2714,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50742402384210",
@@ -2714,6 +2734,7 @@
         "custom-gradazione-12-0",
         "francia",
         "happy-hour",
+        "offerte-natale",
         "over-50",
         "pesce",
         "pinot-meunier",
@@ -2749,7 +2770,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_49273787416914",
@@ -2773,6 +2794,7 @@
         "francia",
         "happy-hour",
         "mondo",
+        "offerte-natale",
         "pesce",
         "pinot-nero",
         "speciale-bollicine",
@@ -2806,7 +2828,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux brut"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50742404874578",
@@ -2860,7 +2882,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50742403596626",
@@ -2881,6 +2903,7 @@
         "custom-gradazione-12-5",
         "francia",
         "happy-hour",
+        "offerte-natale",
         "pesce",
         "pinot-meunier",
         "pinot-nero",
@@ -2914,7 +2937,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895551279442",
@@ -2937,6 +2960,7 @@
         "francia",
         "happy-hour",
         "mondo",
+        "offerte-natale",
         "pinot-meunier",
         "pinot-nero",
         "pinot-noir",
@@ -2972,7 +2996,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895552524626",
@@ -3026,7 +3050,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_43760858333401",
@@ -3052,6 +3076,7 @@
         "happy-hour",
         "metodo-classico",
         "mondo",
+        "offerte-natale",
         "pesce",
         "pinot-meunier",
         "pinot-nero",
@@ -3086,7 +3111,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50742405759314",
@@ -3138,7 +3163,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_43760591864025",
@@ -3166,6 +3191,7 @@
         "happy-hour",
         "metodo-classico",
         "mondo",
+        "offerte-natale",
         "pesce",
         "pinot-meunier",
         "pinot-nero",
@@ -3200,7 +3226,7 @@
         "Pays": "France\nZone de production Premier Cru, Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_48453987238226",
@@ -3221,6 +3247,7 @@
         "francia",
         "giv",
         "happy-hour",
+        "offerte-natale",
         "pesce",
         "sped-2-5",
         "tavola-ferragosto",
@@ -3251,7 +3278,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895586308434",
@@ -3306,7 +3333,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50385379819858",
@@ -3329,6 +3356,7 @@
         "francia",
         "happy-hour",
         "leone",
+        "offerte-natale",
         "pinot-meunier",
         "pinot-nero",
         "pinot-noir",
@@ -3364,7 +3392,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895586242898",
@@ -3418,7 +3446,7 @@
         "Pays": "Italie\nZone de production Montalcino",
         "Taper": "Vin rouge"
       },
-      "checkedAt": "2026-11-29T14:10:59.692Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50742402318674",
@@ -3474,7 +3502,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux demi-sec"
       },
-      "checkedAt": "2026-11-29T14:10:59.692Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50742399598930",
@@ -3494,6 +3522,7 @@
         "custom-gradazione-12-5",
         "francia",
         "happy-hour",
+        "offerte-natale",
         "over-50",
         "pesce",
         "pinot-meunier",
@@ -3529,7 +3558,7 @@
         "Pays": "France\nZone de production Région Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-29T14:10:59.692Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895579361618",
@@ -3585,7 +3614,7 @@
         "Pays": "France\nZone de production 1er Cru, Champagne",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-11-29T14:10:59.692Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50794910253394",
@@ -3605,6 +3634,7 @@
         "custom-gradazione-12-0",
         "francia",
         "happy-hour",
+        "offerte-natale",
         "pesce",
         "pinot-meunier",
         "pinot-nero",
@@ -3639,7 +3669,7 @@
         "Pays": "France\nZone de production Reims, Champagne",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-11-29T14:10:59.692Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_53271237001554",
@@ -3661,6 +3691,7 @@
         "fontana",
         "francia",
         "mondo",
+        "offerte-natale",
         "pesce",
         "pinot-noir",
         "sped-2-5",
@@ -3691,7 +3722,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-29T14:10:59.692Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_42029373030617",
@@ -5664,7 +5695,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-11-26T15:07:26.521Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895591485778",
@@ -5719,7 +5750,7 @@
         "Pays": "Italie\nZone de production Collio Goriziano",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-26T15:07:26.521Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_49249111834962",
@@ -5775,7 +5806,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-26T15:07:26.521Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_53712154558802",
@@ -5800,6 +5831,7 @@
         "francia",
         "mondo",
         "novita",
+        "offerte-natale",
         "over-50",
         "pesce",
         "pinot-nero",
@@ -5834,7 +5866,7 @@
         "Pays": "France\nZone de production Reims, Épernay",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-26T15:07:26.521Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895559799122",
@@ -5891,7 +5923,7 @@
         "Pays": "France\nZone de production Région Champagne",
         "Taper": "Vin mousseux Méthode Classique"
       },
-      "checkedAt": "2026-11-26T15:07:26.521Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47245068599634",
@@ -5946,7 +5978,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-26T15:07:26.521Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895564583250",
@@ -6003,7 +6035,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_49249112326482",
@@ -6059,7 +6091,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle extra brut"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895564026194",
@@ -6101,7 +6133,7 @@
         "Format": "ions techniques",
         "Producteur": "Laherte Frères"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_49249109508434",
@@ -6163,7 +6195,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895594107218",
@@ -6217,7 +6249,7 @@
         "Pays": "France\nZone de production Côte des Blancs",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895596040530",
@@ -6272,7 +6304,7 @@
         "Pays": "France\nZone de production Grand Cru, Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50742403006802",
@@ -6974,6 +7006,7 @@
         "francia",
         "happy-hour",
         "mondo",
+        "offerte-natale",
         "over-50",
         "pinot-nero",
         "pinot-noir",
@@ -7009,7 +7042,7 @@
         "Pays": "France\nZone de production Mouzon Leroux",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-11-26T15:07:26.521Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_39299181740204",
@@ -7071,7 +7104,7 @@
         "Pays": "France\nZone de production Reims et Épernay",
         "Taper": "Vin mousseux sec"
       },
-      "checkedAt": "2026-11-26T15:07:26.521Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50794940760402",
@@ -7124,7 +7157,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-26T15:07:26.521Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_49249152041298",
@@ -7146,6 +7179,7 @@
         "francia",
         "happy-hour",
         "mondo",
+        "offerte-natale",
         "over-50",
         "par-",
         "pesce",
@@ -7180,7 +7214,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-11-26T15:07:26.521Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47245073842514",
@@ -7203,6 +7237,7 @@
         "francia",
         "happy-hour",
         "mondo",
+        "offerte-natale",
         "over-50",
         "speciale-bollicine",
         "tavola-ferragosto",
@@ -7235,7 +7270,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-11-26T15:07:26.521Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50794921263442",
@@ -7256,6 +7291,7 @@
         "custom-gradazione-12-0",
         "francia",
         "happy-hour",
+        "offerte-natale",
         "over-50",
         "pesce",
         "sped-2-5",
@@ -7289,7 +7325,7 @@
         "Pays": "France\nZone de production Les Vertus, Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-11-26T15:07:26.521Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_43760621060313",
@@ -7313,6 +7349,7 @@
         "francia",
         "metodo-classico",
         "mondo",
+        "offerte-natale",
         "over-50",
         "pesce",
         "pinot-meunier",
@@ -7353,7 +7390,7 @@
         "Pays": "France\nZone de production Région Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-25T15:32:37.527Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895565238610",
@@ -7407,7 +7444,7 @@
         "Pays": "France\nZone de production Région Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-11-25T15:32:37.527Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895599907154",
@@ -7446,7 +7483,7 @@
         "Format": "ions techniques",
         "Producteur": "Jerome Coessens"
       },
-      "checkedAt": "2026-11-28T14:08:48.136Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895564550482",
@@ -7485,7 +7522,7 @@
         "Format": "ions techniques",
         "Producteur": "Wirth Michel"
       },
-      "checkedAt": "2026-11-25T15:32:37.527Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895595942226",
@@ -7540,7 +7577,7 @@
         "Pays": "France\nZone de production Grand Cru",
         "Taper": "Vin mousseux Méthode Classique"
       },
-      "checkedAt": "2026-11-28T14:08:48.136Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895595843922",
@@ -7595,7 +7632,7 @@
         "Pays": "France\nZone de production Grand Cru",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-11-28T14:08:48.136Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50794911269202",
@@ -7649,7 +7686,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895600005458",
@@ -7688,7 +7725,7 @@
         "Format": "ions techniques",
         "Producteur": "Jerome Coessens"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895599972690",
@@ -7727,7 +7764,7 @@
         "Format": "ions techniques",
         "Producteur": "Jerome Coessens"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_50794921361746",
@@ -7838,7 +7875,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895571398994",
@@ -7883,7 +7920,7 @@
         "Format": "ions techniques",
         "Producteur": "Frèdèric Savart"
       },
-      "checkedAt": "2026-11-30T16:50:47.400Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_53093681004882",
@@ -7994,7 +8031,7 @@
         "Pays": "Italie\nZone de production Collio, Friuli-Venezia Giulia",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-11-24T15:49:02.857Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     },
     {
       "id": "shopify_FR_47895594697042",
@@ -8207,7 +8244,7 @@
       "productUrl": "https://bottleofitaly.com/fr/products/grande-cuvee-champagne-aoc-brut-krug",
       "merchantDescription": "La Grande Cuvée Champagne AOC Brut de Krug représente l'apogée de l'expression du champagne, avec une finesse que seuls des années de maîtrise et de dévouement peuvent offrir. Ce prestigieux champagne utilise une sélection méticuleuse de vins de réserve, qui sont harmonieusement mélangés avec les meilleurs vins de l'année, créant un ensemble extraordinairement complexe et séduisant.\nAu nez, la Grande Cuvée Krug se distingue par ses notes intenses de fruits mûrs, d'amande grillée, de boulangerie et de levures, résultat d'une longue maturation en cave. Ces fragrances se développent de manière élégante, invitant à une dégustation qui révèle une vinosité extraordinaire.\nEn bouche, ce champagne démontre une structure impeccable, équilibrée par une acidité vive qui permet d'exprimer une fraîcheur inégalée. On perçoit des saveurs de fruits jaunes, de noix, et des nuances de miel et d'agrumes confits, qui se fondent dans une finale persistante et harmonieuse.\nChaque gorgée de la Grande Cuvée Champagne AOC Brut de Krug est une aventure sensorielle, avec une richesse et une complexité que l'on trouve rarement dans d'autres champagnes. Cela rend chaque bouteille particulièrement adaptée aux occasions spéciales ou comme cadeau magnifique pour les amateurs de vin.\nServir à une température d'environ 8-10°C pour en exalter toutes les qualités. L'accord idéal comprend des plats raffinés comme les huîtres, le caviar ou les plats à base de poisson élégants et pas trop épicés. L'excellence de cette Cuvée permet également de l'accompagner de desserts à base de fruits secs ou de pâtisseries fines.",
       "technicalData": {},
-      "checkedAt": "2026-11-28T14:08:48.136Z"
+      "checkedAt": "2026-12-01T23:46:33.501Z"
     }
   ]
 }
