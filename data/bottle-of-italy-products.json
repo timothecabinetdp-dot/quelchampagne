@@ -2,7 +2,7 @@
   "version": 1,
   "merchant": "Bottle of Italy",
   "network": "Webgains",
-  "checkedAt": "2026-12-08T16:37:29.045Z",
+  "checkedAt": "2026-12-09T18:54:09.131Z",
   "count": 150,
   "records": [
     {
@@ -67,7 +67,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_49273787482450",
@@ -126,7 +126,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742403072338",
@@ -181,7 +181,7 @@
         "Pays": "France\nZone de production Premier Cru",
         "Taper": "Vin mousseux sec"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_42148320575705",
@@ -244,7 +244,7 @@
         "Pays": "France\nZone de production Région Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895549903186",
@@ -302,7 +302,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742404284754",
@@ -357,7 +357,7 @@
         "Pays": "France\nZone de production Premier Cru, Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50502043140434",
@@ -391,7 +391,7 @@
       ],
       "price": 39.8,
       "oldPrice": 48.6,
-      "available": true,
+      "available": false,
       "image": "https://cdn.shopify.com/s/files/1/0538/2268/5356/files/cuvee-brut-epc-champagne-bottle-of-italy-min.jpg?v=1742978760",
       "buyUrl": "https://assets.ikhnaie.link/click.html?wgcampaignid=1749318&wgprogramid=311346&product=1&wglinkid=6140840&productid=shopify_FR_50502043140434&productname=Champagne+Cuv%C3%A9e+Brut+-+EPC+Champagne&wgtarget=https%3A%2F%2Fbottleofitaly.com%2Ffr%2Fproducts%2Fchampagne-cuvee-brut-epc-champagne%3F&country=FR&siteid=1749318&clickref=quelchampagne-boutique&utm_source=webgains",
       "productUrl": "https://bottleofitaly.com/fr/products/champagne-cuvee-brut-epc-champagne",
@@ -415,7 +415,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_52901515886930",
@@ -468,7 +468,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47245068697938",
@@ -528,7 +528,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742402810194",
@@ -581,7 +581,7 @@
         "Pays": "Italie\nZone de production Collio",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742406185298",
@@ -634,7 +634,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895568122194",
@@ -688,7 +688,7 @@
         "Pays": "France\nZone de production 1er Cru, Champagne",
         "Taper": "Vin mousseux extra brut"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47245069287762",
@@ -746,7 +746,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742403268946",
@@ -799,7 +799,7 @@
         "Pays": "France\nZone de production Région Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_43760601956569",
@@ -860,7 +860,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux sec"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742403793234",
@@ -915,7 +915,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50459393425746",
@@ -971,7 +971,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895597515090",
@@ -1025,7 +1025,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47245072630098",
@@ -1081,7 +1081,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47245071647058",
@@ -1140,7 +1140,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_53712156590418",
@@ -1200,7 +1200,7 @@
         "Pays": "France\nZone de production Premier Cru, Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50794939580754",
@@ -1231,7 +1231,7 @@
       ],
       "price": 46,
       "oldPrice": 50.8,
-      "available": true,
+      "available": false,
       "image": "https://cdn.shopify.com/s/files/1/0538/2268/5356/files/champagne-cuveI_e-terre-min.jpg?v=1747664216",
       "buyUrl": "https://assets.ikhnaie.link/click.html?wgcampaignid=1749318&wgprogramid=311346&product=1&wglinkid=6140840&productid=shopify_FR_50794939580754&productname=Champagne+Terre+-+Domaine+Augustin+2021&wgtarget=https%3A%2F%2Fbottleofitaly.com%2Ffr%2Fproducts%2Fchampagne-terre-domaine-augustin%3F&country=FR&siteid=1749318&clickref=quelchampagne-boutique&utm_source=webgains",
       "productUrl": "https://bottleofitaly.com/fr/products/champagne-terre-domaine-augustin",
@@ -1255,7 +1255,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_48453987369298",
@@ -1285,7 +1285,7 @@
       ],
       "price": 46.2,
       "oldPrice": 52.5,
-      "available": true,
+      "available": false,
       "image": "https://cdn.shopify.com/s/files/1/0538/2268/5356/files/Beaumont-des-Crayeres-grand-Prestige-Brut-bottle-of-italy.jpg?v=1719570785",
       "buyUrl": "https://assets.ikhnaie.link/click.html?wgcampaignid=1749318&wgprogramid=311346&product=1&wglinkid=6140840&productid=shopify_FR_48453987369298&productname=Champagne+Grand+Prestige+Brut+-+4+anni+-+Beaumont+des+Crayeres&wgtarget=https%3A%2F%2Fbottleofitaly.com%2Ffr%2Fproducts%2Fchampagne-grand-prestige-brut-4-anni-beaumont-des-crayeres%3F&country=FR&siteid=1749318&clickref=quelchampagne-boutique&utm_source=webgains",
       "productUrl": "https://bottleofitaly.com/fr/products/champagne-grand-prestige-brut-4-anni-beaumont-des-crayeres",
@@ -1309,7 +1309,7 @@
         "Pays": "France\nZone de production Beaumont des Crayeres",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895554261330",
@@ -1366,7 +1366,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895603151186",
@@ -1418,7 +1418,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50341299487058",
@@ -1477,7 +1477,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle rosé"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895552426322",
@@ -1534,7 +1534,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895593419090",
@@ -1588,7 +1588,7 @@
         "Pays": "France\nZone de production Grand Cru",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47245069091154",
@@ -1643,7 +1643,7 @@
         "Pays": "France\nZone de production Région Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47245072531794",
@@ -1699,7 +1699,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_53712154100050",
@@ -1757,7 +1757,7 @@
         "Pays": "France\nZone de production Premier Cru, Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_43760854302937",
@@ -1819,7 +1819,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_42029373063385",
@@ -1885,7 +1885,7 @@
         "Pays": "France\nZone de production Montagne de Reims",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895587815762",
@@ -1942,7 +1942,7 @@
         "Pays": "France\nZone de production Grand Cru",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47245071843666",
@@ -2000,7 +2000,7 @@
         "Pays": "France\nZone de production Côte des Blancs",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895579525458",
@@ -2054,7 +2054,7 @@
         "Pays": "France\nZone de production 1er Cru, Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895586210130",
@@ -2111,7 +2111,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux rosé demi-sec"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_43760860201177",
@@ -2175,7 +2175,7 @@
         "Pays": "France\nZone de production Reims, Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742399205714",
@@ -2229,7 +2229,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895594041682",
@@ -2283,7 +2283,7 @@
         "Pays": "France\nZone de production Côte des Blancs",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895596826962",
@@ -2336,7 +2336,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895590011218",
@@ -2390,7 +2390,7 @@
         "Pays": "France\nZone de production Grand Cru",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895579165010",
@@ -2446,7 +2446,7 @@
         "Pays": "France\nZone de production Mouzon, Champagne",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895561797970",
@@ -2487,7 +2487,7 @@
         "Format": "ions techniques",
         "Producteur": "Laherte Frères\nVintage 2021"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_42150252085465",
@@ -2548,7 +2548,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895567106386",
@@ -2602,7 +2602,7 @@
         "Pays": "France\nZone de production Les Charmiers, Premier Cru",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50794913464658",
@@ -2635,7 +2635,7 @@
       ],
       "price": 203.4,
       "oldPrice": 249.4,
-      "available": true,
+      "available": false,
       "image": "https://cdn.shopify.com/s/files/1/0538/2268/5356/files/ChampagneLouisSalmon-Billecart-Salmon-Bottle-of-Italy-Copia-min.jpg?v=1747663344",
       "buyUrl": "https://assets.ikhnaie.link/click.html?wgcampaignid=1749318&wgprogramid=311346&product=1&wglinkid=6140840&productid=shopify_FR_50794913464658&productname=Champagne+Louis+Salmon+-+Billecart-Salmon+2009&wgtarget=https%3A%2F%2Fbottleofitaly.com%2Ffr%2Fproducts%2Fchampagne-louis-salmon-billecart-salmon%3F&country=FR&siteid=1749318&clickref=quelchampagne-boutique&utm_source=webgains",
       "productUrl": "https://bottleofitaly.com/fr/products/champagne-louis-salmon-billecart-salmon",
@@ -2659,7 +2659,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_53093687427410",
@@ -2714,7 +2714,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742402384210",
@@ -2770,7 +2770,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_49273787416914",
@@ -2828,7 +2828,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux brut"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742404874578",
@@ -2882,7 +2882,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742403596626",
@@ -2937,7 +2937,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895551279442",
@@ -2996,7 +2996,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895552524626",
@@ -3050,7 +3050,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_43760858333401",
@@ -3111,7 +3111,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742405759314",
@@ -3163,7 +3163,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_43760591864025",
@@ -3226,7 +3226,7 @@
         "Pays": "France\nZone de production Premier Cru, Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_48453987238226",
@@ -3256,7 +3256,7 @@
       ],
       "price": 41.7,
       "oldPrice": 49.4,
-      "available": true,
+      "available": false,
       "image": "https://cdn.shopify.com/s/files/1/0538/2268/5356/files/Beaumont-des-Crayeres-GrandReserve-Brut-bottle-of-italy.jpg?v=1719570802",
       "buyUrl": "https://assets.ikhnaie.link/click.html?wgcampaignid=1749318&wgprogramid=311346&product=1&wglinkid=6140840&productid=shopify_FR_48453987238226&productname=Champagne+Grand+Reserve+Brut+-+3+anni+-+Beaumont+des+Crayeres&wgtarget=https://bottleofitaly.com/fr/products/champagne-grand-reserve-brut-3-anni-beaumont-des-crayeres?&country=FR&utm_source=webgains&siteid=1749318&clickref=quelchampagne-boutique",
       "productUrl": "https://bottleofitaly.com/fr/products/champagne-grand-reserve-brut-3-anni-beaumont-des-crayeres",
@@ -3278,7 +3278,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895586308434",
@@ -3333,7 +3333,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50385379819858",
@@ -3392,7 +3392,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895586242898",
@@ -3446,7 +3446,7 @@
         "Pays": "Italie\nZone de production Montalcino",
         "Taper": "Vin rouge"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742402318674",
@@ -3502,7 +3502,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux demi-sec"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742399598930",
@@ -3558,7 +3558,7 @@
         "Pays": "France\nZone de production Région Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895579361618",
@@ -3614,7 +3614,7 @@
         "Pays": "France\nZone de production 1er Cru, Champagne",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50794910253394",
@@ -3645,7 +3645,7 @@
       ],
       "price": 45.9,
       "oldPrice": 52.2,
-      "available": true,
+      "available": false,
       "image": "https://cdn.shopify.com/s/files/1/0538/2268/5356/files/ChampagneInspiration1818-Billecart-Salmon-Bottle-of-Italy-min.jpg?v=1747662968",
       "buyUrl": "https://assets.ikhnaie.link/click.html?wgcampaignid=1749318&wgprogramid=311346&product=1&wglinkid=6140840&productid=shopify_FR_50794910253394&productname=Champagne+Inspiration+1818+-+Billecart-Salmon&wgtarget=https://bottleofitaly.com/fr/products/champagne-inspiration-1818-billecart-salmon?&country=FR&utm_source=webgains&siteid=1749318&clickref=quelchampagne-boutique",
       "productUrl": "https://bottleofitaly.com/fr/products/champagne-inspiration-1818-billecart-salmon",
@@ -3669,7 +3669,7 @@
         "Pays": "France\nZone de production Reims, Champagne",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_53271237001554",
@@ -3722,7 +3722,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_42029373030617",
@@ -3786,7 +3786,7 @@
         "Pays": "France\nZone de production Montagne de Reims",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-04T05:53:48.258Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_42150251626713",
@@ -3849,7 +3849,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux brut"
       },
-      "checkedAt": "2026-12-04T05:53:48.258Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895597941074",
@@ -3903,7 +3903,7 @@
         "Pays": "France\nZone de production Montagne de Reims",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-04T05:53:48.258Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895551672658",
@@ -3959,7 +3959,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-04T05:53:48.258Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895598104914",
@@ -4015,7 +4015,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-04T05:53:48.258Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895586341202",
@@ -4073,7 +4073,7 @@
         "Pays": "France\nZone de production Grand Cru, Champagne",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-12-04T05:53:48.258Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_53271237165394",
@@ -4125,7 +4125,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-04T05:53:48.258Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895589749074",
@@ -4179,7 +4179,7 @@
         "Pays": "France\nZone de production Grand Cru",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-04T05:53:48.258Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742404383058",
@@ -4232,7 +4232,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux extra brut"
       },
-      "checkedAt": "2026-12-04T05:53:48.258Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742404350290",
@@ -4287,7 +4287,7 @@
         "Pays": "France\nZone de production Premier Cru, Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-04T05:53:48.258Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895888953682",
@@ -4341,7 +4341,7 @@
         "Pays": "France\nZone de production Région Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-04T05:53:48.258Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_52901515067730",
@@ -4395,7 +4395,7 @@
         "Pays": "France\nZone de production Région Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-04T05:53:48.258Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895568187730",
@@ -4453,7 +4453,7 @@
         "Pays": "France\nZone de production Montagne de Reims",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895586144594",
@@ -4509,7 +4509,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-06T14:20:34.827Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742403531090",
@@ -4558,7 +4558,7 @@
         "Pays": "France\nZone de production Senlis",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50502043533650",
@@ -4591,7 +4591,7 @@
       ],
       "price": 51.5,
       "oldPrice": 59.6,
-      "available": true,
+      "available": false,
       "image": "https://cdn.shopify.com/s/files/1/0538/2268/5356/files/blanc-de-blancs-brut-epc-bottle-of-italy-min.jpg?v=1742978481",
       "buyUrl": "https://assets.ikhnaie.link/click.html?wgcampaignid=1749318&wgprogramid=311346&product=1&wglinkid=6140840&productid=shopify_FR_50502043533650&productname=Champagne+Blanc+de+Blancs+Brut+-+30+Mesi+-+EPC+Champagne&wgtarget=https://bottleofitaly.com/fr/products/champagne-blanc-de-blancs-brut-30-mesi-epc-champagne?&country=FR&utm_source=webgains&siteid=1749318&clickref=quelchampagne-boutique",
       "productUrl": "https://bottleofitaly.com/fr/products/champagne-blanc-de-blancs-brut-30-mesi-epc-champagne",
@@ -4614,7 +4614,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-06T14:20:34.827Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742403137874",
@@ -4670,7 +4670,7 @@
         "Pays": "France\nZone de production Premier Cru, Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-12-06T14:20:34.827Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895592698194",
@@ -4725,7 +4725,7 @@
         "Pays": "France\nZone de production Grand Cru",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895559733586",
@@ -4779,7 +4779,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-05T14:16:38.509Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_53712156787026",
@@ -4838,7 +4838,7 @@
         "Pays": "France\nZone de production Premier Cru, Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-05T14:16:38.509Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895560618322",
@@ -4898,7 +4898,7 @@
         "Pays": "France\nZone de production Aÿ",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-05T14:16:38.509Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895591158098",
@@ -4951,7 +4951,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-05T14:16:38.509Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895591125330",
@@ -5007,7 +5007,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-12-05T14:16:38.509Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895589912914",
@@ -5062,7 +5062,7 @@
         "Pays": "France\nZone de production Grand Cru",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-05T14:16:38.509Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742403563858",
@@ -5115,7 +5115,7 @@
         "Pays": "France\nZone de production Premier Cru, Champagne",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_42150251757785",
@@ -5177,7 +5177,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47245068206418",
@@ -5237,7 +5237,7 @@
         "Pays": "France\nZone de production Trois Puits, Montagne de Reims",
         "Taper": "Vin mousseux Méthode Classique"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742403858770",
@@ -5288,7 +5288,7 @@
         "Pays": "France\nZone de production Région Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742403236178",
@@ -5343,7 +5343,7 @@
         "Pays": "France\nZone de production Premier Cru, Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50502043894098",
@@ -5377,7 +5377,7 @@
       ],
       "price": 56.3,
       "oldPrice": 67.5,
-      "available": true,
+      "available": false,
       "image": "https://cdn.shopify.com/s/files/1/0538/2268/5356/files/blanc-de-blancs-brut-nature-epc-bottle-of-italy-min.jpg?v=1742978509",
       "buyUrl": "https://assets.ikhnaie.link/click.html?wgcampaignid=1749318&wgprogramid=311346&product=1&wglinkid=6140840&productid=shopify_FR_50502043894098&productname=Champagne+Blanc+de+Blancs+Brut+Nature+-+24+Mesi+-+EPC+Champagne&wgtarget=https://bottleofitaly.com/fr/products/champagne-blanc-de-blancs-brut-nature-24-mesi-epc-champagne?&country=FR&utm_source=webgains&siteid=1749318&clickref=quelchampagne-boutique",
       "productUrl": "https://bottleofitaly.com/fr/products/champagne-blanc-de-blancs-brut-nature-24-mesi-epc-champagne",
@@ -5401,7 +5401,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_53712157540690",
@@ -5462,7 +5462,7 @@
         "Pays": "France\nZone de production Premier Cru, Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-07T16:55:27.046Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50459393720658",
@@ -5517,7 +5517,7 @@
         "Pays": "France\nZone de production Mareuil-sur-Aÿ",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-07T16:55:27.046Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47245073285458",
@@ -5572,7 +5572,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-07T16:55:27.046Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895578313042",
@@ -5630,7 +5630,7 @@
         "Pays": "France\nZone de production Mouzon-Leroux",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-12-07T16:55:27.046Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895560159570",
@@ -5687,7 +5687,7 @@
         "Pays": "France\nZone de production Réserve d’Aÿ",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-07T16:55:27.046Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_52901514117458",
@@ -5742,7 +5742,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-07T16:55:27.046Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895592599890",
@@ -5798,7 +5798,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895591485778",
@@ -5853,7 +5853,7 @@
         "Pays": "Italie\nZone de production Collio Goriziano",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_49249111834962",
@@ -5909,7 +5909,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_53712154558802",
@@ -5969,7 +5969,7 @@
         "Pays": "France\nZone de production Reims, Épernay",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895559799122",
@@ -6026,7 +6026,7 @@
         "Pays": "France\nZone de production Région Champagne",
         "Taper": "Vin mousseux Méthode Classique"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47245068599634",
@@ -6081,7 +6081,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895564583250",
@@ -6138,7 +6138,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_49249112326482",
@@ -6194,7 +6194,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle extra brut"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895564026194",
@@ -6236,7 +6236,7 @@
         "Format": "ions techniques",
         "Producteur": "Laherte Frères"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_49249109508434",
@@ -6298,7 +6298,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895594107218",
@@ -6352,7 +6352,7 @@
         "Pays": "France\nZone de production Côte des Blancs",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895596040530",
@@ -6407,7 +6407,7 @@
         "Pays": "France\nZone de production Grand Cru, Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742403006802",
@@ -6521,7 +6521,7 @@
         "Pays": "France\nZone de production Côte des Blancs",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895589945682",
@@ -6578,7 +6578,7 @@
         "Pays": "France\nZone de production Grand Cru",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895597056338",
@@ -6632,7 +6632,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742404153682",
@@ -6685,7 +6685,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux rosé méthode classique"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47245073023314",
@@ -6744,7 +6744,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895559995730",
@@ -6782,8 +6782,26 @@
       "buyUrl": "https://assets.ikhnaie.link/click.html?wgcampaignid=1749318&wgprogramid=311346&product=1&wglinkid=6140840&productid=shopify_FR_47895559995730&productname=Champagne+Mon+Ros%C3%A9+de+Saign%C3%A9e+Brut+-+Le+Gu%C3%A8dard&wgtarget=https://bottleofitaly.com/fr/products/champagne-mon-rose-de-saignee-brut-le-guedard?&country=FR&utm_source=webgains&siteid=1749318&clickref=quelchampagne-boutique",
       "productUrl": "https://bottleofitaly.com/fr/products/champagne-mon-rose-de-saignee-brut-le-guedard",
       "merchantDescription": "Lo Champagne Mon Rosé de Saignée Brut di Le Guèdard è un autentico capolavoro dell'enologia francese, un vino che nasce dal cuore della rinomata regione dello Champagne. Questo rosé è prodotto attraverso il metodo saignée, che conferisce al vino un colore rosato intenso grazie alla breve macerazione delle bucce di uva nera.\nAll'olfatto, il Mon Rosé de Saignée Brut si apre con un bouquet intrigante e complesso, dominato da note di fragoline di bosco, ciliegie mature e una sfumatura di agrumi che dona freschezza. Sul palato, questo Champagne si distingue per la sua vivacità e la finezza delle bollicine che accarezzano la lingua, esprimendo al contempo una struttura armoniosa e ben bilanciata.\nLa scelta del dosaggio Brut esalta la purezza del frutto, mantenendo un equilibrio perfetto tra acidità e dolcezza residua. Ideale come aperitivo, questo rosé è anche un compagno eccellente per piatti a base di pesce, carpacci di carne e dolci a base di frutti rossi.\nProdotto con dedizione meticolosa da Le Guèdard, Mon Rosé de Saignée Brut rappresenta la quintessenza dell'eleganza e della raffinatezza champenoise, un vino che sa emozionare ed incantare, perfetto per le grandi occasioni e per momenti di puro piacere.",
-      "technicalData": {},
-      "checkedAt": "2026-12-07T16:55:27.046Z"
+      "technicalData": {
+        "Format": "ions techniques",
+        "Producteur": "Le Guèdard",
+        "Nom": "Champagne",
+        "Variété": "Pinot Noir",
+        "Gradation": "12.5%\nFormat 75 cl",
+        "Profil aromatique": "Fruits rouges, notes florales, levures",
+        "Méthode de vinification": "Méthode traditionnelle, refermentation en bouteille",
+        "Vieillissement": "Minimum 15 mois sur lies",
+        "Type de fût": "Fûts de chêne et acier",
+        "Sucres résiduels": "Brut (0-12 g/l)",
+        "Couleur": "Rosé",
+        "Température de service": "8-10°C",
+        "Consommation recommandée": "À consommer dans les 3-5 ans",
+        "Accompagnement": "Apéritifs, poissons, viandes blanches",
+        "Région": "Champagne",
+        "Pays": "France\nZone de production Champagne",
+        "Taper": "Mousseux"
+      },
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895579296082",
@@ -6839,7 +6857,7 @@
         "Pays": "France\nZone de production Grand Cru, Champagne",
         "Taper": "Vin mousseux méthode traditionnelle rosé extra brut"
       },
-      "checkedAt": "2026-12-06T14:20:34.827Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50742403039570",
@@ -6896,7 +6914,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-06T14:20:34.827Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_48534936224082",
@@ -6950,7 +6968,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-06T14:20:34.827Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_43760629088473",
@@ -7017,7 +7035,7 @@
         "Pays": "France\nZone de production Région Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-12-06T14:20:34.827Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895574544722",
@@ -7072,7 +7090,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-06T14:20:34.827Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895578673490",
@@ -7130,7 +7148,7 @@
         "Pays": "France\nZone de production Mouzon Leroux",
         "Taper": "Vin mousseux méthode classique"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_39299181740204",
@@ -7192,7 +7210,7 @@
         "Pays": "France\nZone de production Reims et Épernay",
         "Taper": "Vin mousseux sec"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50794940760402",
@@ -7245,7 +7263,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_49249152041298",
@@ -7302,7 +7320,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47245073842514",
@@ -7358,7 +7376,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50794921263442",
@@ -7389,7 +7407,7 @@
       ],
       "price": 80.9,
       "oldPrice": 91.9,
-      "available": true,
+      "available": false,
       "image": "https://cdn.shopify.com/s/files/1/0538/2268/5356/files/ChampagneLesVertus-DomaineAugustin-Bottle-of-Italy-min.jpg?v=1747663332",
       "buyUrl": "https://assets.ikhnaie.link/click.html?wgcampaignid=1749318&wgprogramid=311346&product=1&wglinkid=6140840&productid=shopify_FR_50794921263442&productname=Champagne+Les+Vertus+-+Domaine+Augustin+2019&wgtarget=https://bottleofitaly.com/fr/products/champagne-les-vertus-domaine-augustin?&country=FR&utm_source=webgains&siteid=1749318&clickref=quelchampagne-boutique",
       "productUrl": "https://bottleofitaly.com/fr/products/champagne-les-vertus-domaine-augustin",
@@ -7413,7 +7431,7 @@
         "Pays": "France\nZone de production Les Vertus, Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-12-03T04:55:05.918Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_43760621060313",
@@ -7478,7 +7496,7 @@
         "Pays": "France\nZone de production Région Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895565238610",
@@ -7513,8 +7531,26 @@
       "buyUrl": "https://assets.ikhnaie.link/click.html?wgcampaignid=1749318&wgprogramid=311346&product=1&wglinkid=6140840&productid=shopify_FR_47895565238610&productname=Champagne+Quintette+5+Terroirs+Extra+Brut+-+J-M+Seleque&wgtarget=https://bottleofitaly.com/fr/products/champagne-quintette-5-terroirs-extra-brut-j-m-seleque?&country=FR&utm_source=webgains&siteid=1749318&clickref=quelchampagne-boutique",
       "productUrl": "https://bottleofitaly.com/fr/products/champagne-quintette-5-terroirs-extra-brut-j-m-seleque",
       "merchantDescription": "Lo Champagne Quintette 5 Terroirs Extra Brut di J-M Seleque è una perla rara proveniente dai cinque principali terroirs della maison, ciascuno dei quali conferisce una nota distintiva al vino. Ottenuto da un blend armonioso di uve Chardonnay, Pinot Noir e Pinot Meunier, questo champagne si distingue per la sua eleganza e complessità.\nAll'occhio, si presenta con un colore giallo paglierino brillante, attraversato da un perlage fine e persistente che richiama immediatamente freschezza. Al naso, rivela un bouquet ricco e raffinato di frutta a polpa bianca, note agrumate e un delicato tocco di fiori bianchi. Si percepiscono anche accenni di nocciole tostate e crosta di pane, derivanti dal lungo affinamento sui lieviti.\nAl palato, lo Champagne Quintette 5 Terroirs Extra Brut mostra una struttura ben equilibrata, con una piacevole acidità che prolunga la persistenza gustativa. Il finale è lungo e minerale, lasciando una sensazione di purezza e finezza. Questo champagne è perfetto per essere gustato come aperitivo, ma si abbina magnificamente anche con piatti a base di pesce, frutti di mare e carni bianche.\nLa scelta del dosaggio Extra Brut, ovvero con un residuo zuccherino molto basso, esalta ulteriormente la naturale freschezza e la finezza di questo straordinario champagne. J-M Seleque riesce così a creare un vino di grande carattere, che riflette pienamente l'unicità e la diversità dei terroirs della regione della Champagne.",
-      "technicalData": {},
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "technicalData": {
+        "Format": "ions techniques",
+        "Producteur": "J-M Seleque",
+        "Nom": "Champagne",
+        "Variété": "Chardonnay",
+        "Gradation": "13.0%\nFormat 75 cl",
+        "Profil aromatique": "Notes d'agrumes, levures, fruits blancs",
+        "Méthode de vinification": "Méthode traditionnelle (prise de mousse en bouteille)",
+        "Vieillissement": "Minimum 15 mois sur lies",
+        "Type de fût": "Cuves en acier inoxydable et bouteille",
+        "Sucres résiduels": "Extra brut (0-6 g/l)",
+        "Couleur": "Jaune paille avec reflets dorés",
+        "Température de service": "8-10°C",
+        "Consommation recommandée": "À consommer dans les 3-5 ans après la vendange",
+        "Accompagnement": "Apéritifs, fruits de mer, plats légers",
+        "Région": "Champagne",
+        "Pays": "France\nZone de production Région Champagne",
+        "Taper": "Vin mousseux méthode traditionnelle"
+      },
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895599907154",
@@ -7553,7 +7589,7 @@
         "Format": "ions techniques",
         "Producteur": "Jerome Coessens"
       },
-      "checkedAt": "2026-12-07T16:55:27.046Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895564550482",
@@ -7592,7 +7628,7 @@
         "Format": "ions techniques",
         "Producteur": "Wirth Michel"
       },
-      "checkedAt": "2026-12-07T16:55:27.046Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895595942226",
@@ -7647,7 +7683,7 @@
         "Pays": "France\nZone de production Grand Cru",
         "Taper": "Vin mousseux Méthode Classique"
       },
-      "checkedAt": "2026-12-07T16:55:27.046Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895595843922",
@@ -7683,8 +7719,26 @@
       "buyUrl": "https://assets.ikhnaie.link/click.html?wgcampaignid=1749318&wgprogramid=311346&product=1&wglinkid=6140840&productid=shopify_FR_47895595843922&productname=Champagne+Blanc+de+Blancs+Mixolydien+n%C2%B099+Extra+Brut+Grand+Cru+-+Stephane+Regnault&wgtarget=https://bottleofitaly.com/fr/products/champagne-blanc-de-blancs-mixolydien-n-99-extra-brut-grand-cru-stephane-regnault?&country=FR&utm_source=webgains&siteid=1749318&clickref=quelchampagne-boutique",
       "productUrl": "https://bottleofitaly.com/fr/products/champagne-blanc-de-blancs-mixolydien-n-99-extra-brut-grand-cru-stephane-regnault",
       "merchantDescription": "Le Champagne Blanc de Blancs Mixolydien n°99 Extra Brut Grand Cru de Stephane Regnault est une véritable célébration des qualités extraordinaires du cépage Chardonnay. Produit exclusivement avec des raisins Grand Cru provenant des meilleurs vignobles de la Côte des Blancs, ce champagne se distingue par sa fraîcheur et sa complexité. À la vue, il présente une couleur dorée avec des reflets verdâtres et un perlage fin et persistant.\nAu nez, il s'ouvre sur un bouquet parfumé et enveloppant, caractérisé par des notes d'agrumes, de fleurs blanches, et une légère touche de fruits à chair blanche comme la pomme verte et la poire. En bouche, il confirme son élégance et sa précision, offrant une sensation veloutée et crémeuse, équilibrée par une acidité marquée qui apporte fraîcheur et vitalité. La finale est longue et minérale, avec un arrière-goût rappelant les amandes grillées et le pain tout juste sorti du four.\nLe processus attentif de vinification de Stephane Regnault, associé à un minimum de quatre ans d'affinage sur lies, garantit une complexité et une profondeur qui le rendent parfait tant pour les occasions spéciales que pour le plaisir quotidien. À servir entre 8 et 10 degrés Celsius, il peut être accompagné de plats de poisson, carpaccios et fromages frais, sublimant au mieux chaque saveur.",
-      "technicalData": {},
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "technicalData": {
+        "Format": "ions techniques",
+        "Producteur": "Stephane Regnault",
+        "Nom": "Champagne Grand Cru",
+        "Variété": "Chardonnay",
+        "Gradation": "12.5%\nFormat 75 cl",
+        "Profil aromatique": "Notes d'agrumes, fleurs blanches, minéral",
+        "Méthode de vinification": "Méthode traditionnelle, fermentation en bouteille",
+        "Vieillissement": "Minimum 36 mois sur lies",
+        "Type de fût": "Cuves en acier inoxydable et bouteille",
+        "Sucres résiduels": "Extra brut (0-6 g/l)",
+        "Couleur": "Jaune paille clair",
+        "Température de service": "8-10°C",
+        "Consommation recommandée": "À consommer dans les 5 ans après la vendange",
+        "Accompagnement": "Fruits de mer, poisson, apéritifs",
+        "Région": "Champagne",
+        "Pays": "France\nZone de production Grand Cru",
+        "Taper": "Vin mousseux méthode traditionnelle"
+      },
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50794911269202",
@@ -7714,7 +7768,7 @@
       ],
       "price": 99.9,
       "oldPrice": 114,
-      "available": true,
+      "available": false,
       "image": "https://cdn.shopify.com/s/files/1/0538/2268/5356/files/ChampagneLeBlancdeBlancs-Billecart-Salmon-Bottle-of-Italy-min-min.jpg?v=1764759213",
       "buyUrl": "https://assets.ikhnaie.link/click.html?wgcampaignid=1749318&wgprogramid=311346&product=1&wglinkid=6140840&productid=shopify_FR_50794911269202&productname=Champagne+Le+Blanc+de+Blancs+-+Billecart-Salmon&wgtarget=https://bottleofitaly.com/fr/products/champagne-le-blanc-de-blancs-billecart-salmon?&country=FR&utm_source=webgains&siteid=1749318&clickref=quelchampagne-boutique",
       "productUrl": "https://bottleofitaly.com/fr/products/champagne-le-blanc-de-blancs-billecart-salmon",
@@ -7738,7 +7792,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux méthode traditionnelle"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895600005458",
@@ -7777,7 +7831,7 @@
         "Format": "ions techniques",
         "Producteur": "Jerome Coessens"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895599972690",
@@ -7816,7 +7870,7 @@
         "Format": "ions techniques",
         "Producteur": "Jerome Coessens"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_50794921361746",
@@ -7927,7 +7981,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-06T14:20:34.827Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895571398994",
@@ -7968,8 +8022,11 @@
       "buyUrl": "https://assets.ikhnaie.link/click.html?wgcampaignid=1749318&wgprogramid=311346&product=1&wglinkid=6140840&productid=shopify_FR_47895571398994&productname=Champagne+Ros%C3%A9+Bulles+de+Rose+Extra+Brut+1er+Cru+-+Fr%C3%A8d%C3%A8ric+Savart&wgtarget=https://bottleofitaly.com/fr/products/champagne-rose-bulles-de-rose-extra-brut-1er-cru-frederic-savart?&country=FR&utm_source=webgains&siteid=1749318&clickref=quelchampagne-boutique",
       "productUrl": "https://bottleofitaly.com/fr/products/champagne-rose-bulles-de-rose-extra-brut-1er-cru-frederic-savart",
       "merchantDescription": "Il Champagne Rosé Bulles de Rose Extra Brut 1er Cru di Frèdèric Savart rappresenta un'eccellenza dell'arte spumantistica di questa rinomata maison. Questo rosé d'alta gamma incarna la perfetta combinazione tra eleganza e profondità, distinguendosi per la sua freschezza e complessità. Al naso, si possono percepire note delicate di frutti di bosco rossi, come fragola e lampone, accompagnate da un tocco di scorza di agrumi e una leggera sfumatura floreale. In bocca, il Bulles de Rose Extra Brut si rivela vibrante e raffinato, con bolle finissime che esaltano il gusto strutturato e ben equilibrato. La sua acidità vivace è bilanciata da una leggera mineralità, retaggio dei suoli gessosi del terroir di Premier Cru della Montagne de Reims da cui provengono le uve. Un finale lungo e preciso chiude l'esperienza degustativa, rendendolo un compagno ideale per piatti di pesce, crostacei, e formaggi freschi. Questo Champagne è perfetto per chi cerca un rosé che unisca raffinatezza e carattere, in una celebrazione del savoir-faire di Frèdèric Savart.",
-      "technicalData": {},
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "technicalData": {
+        "Format": "ions techniques",
+        "Producteur": "Frèdèric Savart"
+      },
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_53093681004882",
@@ -8022,7 +8079,7 @@
         "Pays": "France\nZone de production Côte des Blancs",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_53712153739602",
@@ -8080,7 +8137,7 @@
         "Pays": "Italie\nZone de production Collio, Friuli-Venezia Giulia",
         "Taper": "Vin mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_47895594697042",
@@ -8136,7 +8193,7 @@
         "Pays": "France\nZone de production Grand Cru",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_53712157737298",
@@ -8194,7 +8251,7 @@
         "Pays": "France\nZone de production Reims, Champagne",
         "Taper": "Vin mousseux Méthode Classique"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_53712154820946",
@@ -8251,7 +8308,7 @@
         "Pays": "France\nZone de production Champagne",
         "Taper": "Mousseux"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     },
     {
       "id": "shopify_FR_43760556310745",
@@ -8312,7 +8369,7 @@
         "Pays": "France\nZone de production Reims et Épernay",
         "Taper": "Vin mousseux brut"
       },
-      "checkedAt": "2026-12-08T16:37:29.045Z"
+      "checkedAt": "2026-12-09T18:54:09.131Z"
     }
   ]
 }
